@@ -38,7 +38,7 @@ It leaves decoding and drawing the image to you, along with WiFi setup screens a
 
 You need a device API key.
 
-- **On TRMNL's server**, hardware we don't make needs a [BYOD license](https://shop.trmnl.com/products/byod), or a [14-day free trial](https://trmnl.com/byod-trial). Set up the device with the [BYOD guide](https://docs.trmnl.com/go/diy/byod), then copy its Device API Key from [Developer Perks](https://trmnl.com/devices/current/developer/edit).
+- **On TRMNL's server**, hardware we don't make needs a [BYOD license](https://shop.trmnl.com/products/byod). Set up the device with the [BYOD guide](https://docs.trmnl.com/go/diy/byod), then copy its Device API Key from [Developer Perks](https://trmnl.com/devices/current/developer/edit).
 - **On your own server**, use the key from its settings and pass your server's URL to `getAPI()`.
 
 ## Quick start: ESP32 (Arduino)
